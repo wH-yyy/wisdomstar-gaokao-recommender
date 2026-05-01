@@ -34,7 +34,7 @@ def create_app():
     
     # MySQL 配置（远程）
     DB_USERNAME = 'root'
-    DB_PASSWORD = '123456'
+    DB_PASSWORD = 'XJTU2234412920'
     DB_HOST = '127.0.0.1'
     DB_PORT = '3306'
     DB_NAME = 'gkzy_mysql'
