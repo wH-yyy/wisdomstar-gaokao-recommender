@@ -13,6 +13,8 @@ wisdom-star-gaokao-application-data-analysis-platform/
 └── gkzy-data-engine/      # 数据爬取引擎
 ```
 
+![输入图片说明](architecture.png)
+
 ## 技术栈
 
 ### 后端
